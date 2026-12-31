@@ -1,0 +1,56 @@
+<!-- Defines the document as HTML5 and sets the language to English -->
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- Sets character encoding so emojis and special characters display properly -->
+    <meta charset="utf-8">
+    <!-- Makes the website responsive and fit nicely on mobile screens (including notched phones) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <!-- The title shown in the browser tab -->
+    <title>My Kitchen</title>
+    <!-- Description metadata for search engines -->
+    <meta name="claude:search"
+        content="A home cooking recipe website with photo recipe cards, breakfast, lunch and dinner and dessert filters, a personal story section and a contact page.">
+    <!-- Loads the "Amiri" font from Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Links your CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Floating hamburger button to open the navigation menu -->
+    <header><button id="open" aria-label="Open menu">☰</button></header>
+
+    <!-- Full-screen slide-out menu (hidden by default) -->
+    <div id="menu" hidden>
+        <button id="close" aria-label="Close menu">✕</button>
+        <nav id="nav"></nav>
+    </div>
+
+    <!-- Main page container that centers your content -->
+    <div class="wrap">
+        <!-- JavaScript dynamically injects the current page (Home, Recipes, Story, Contact) here -->
+        <main id="main"></main>
+
+        <!-- Bottom footer with Instagram icon link and copyright -->
+        <footer>
+            <a id="insta" class="insta-link" target="_blank" rel="noopener" aria-label="Instagram">
+                <!-- Clean SVG Instagram icon instead of plain text -->
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+            </a>
+            <p>Copyright © 2026 <span id="brand"></span></p>
+        </footer>
+    </div>
+
+    <!-- Loads your site info and recipes data FIRST, then runs the main logic -->
+    <script src="recipes.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
