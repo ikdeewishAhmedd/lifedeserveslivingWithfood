@@ -1,17 +1,14 @@
 /* ===== YOUR INFO: change the text between the quotes ===== */
 const SITE = {
-  name: "My Kitchen",
+ name: "My Kitchen",
   cover: "kitchen.jpg",
   welcome: "Food I love to cook and plate.",
   me: "me.jpg",
-  story: "Hi, I’m [your name]! I started cooking because [your reason]. Here I share the dishes I make and how I make them.",
-  work: "I’m open to [private dinners, events, collaborations]. Send me a message.",
+  story: "Hi, I’m Ahmed! I was born in 2005 and grew up in Libya. I started cooking young—around 7 to 9 years old—because my older siblings were studying abroad and my mom was working, so I stepped in to cook for my twin brother. Two years ago I moved to Spain, where I finally got to cook more than ever and completely fell in love with the craft. I love how a single spice or fresh herb can transform an entire dish. I’m always eager to learn more, get real kitchen experience, and someday travel the world to taste different cuisines and cultures. Most of all, I love hosting and cooking for people. If you’re in Granada, Spain and want me to cook for you, just let me know!",
+  work: "I’m open to private dinners, events, and collaborations in Granada. Send me a message.",
 
-  // Split into two parts so bots scanning the file don't immediately grab a plain email string
-  emailUser: "ahr67677",     // Everything BEFORE the @
-  emailDomain: "gmail.com",  // Everything AFTER the @
-
-  // Your Instagram handle (without the @ symbol)
+  emailUser: "ahr67677",
+  emailDomain: "gmail.com",
   instagram: "lifedeservesliving"
 };
 
