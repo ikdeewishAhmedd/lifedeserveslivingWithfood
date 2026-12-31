@@ -1,6 +1,6 @@
 /* ===== YOUR INFO: change the text between the quotes ===== */
 const SITE = {
-  name: "My Kitchen",
+ name: "Life Deserves Flavor",
   cover: "kitchen.jpg",
   welcome: "Dishes I love to cook, plate, and share.",
   me: "me.jpg",
